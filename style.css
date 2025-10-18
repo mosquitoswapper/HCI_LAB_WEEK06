@@ -1,46 +1,44 @@
-    body {
+body {
     background-color: #a2cbfa;
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    }
+}
 
-    header {
+header {
     background-color: #618fba;
     color: white;
     text-align: center;
     padding: 20px;
     border-radius: 0 0 10px 10px;
-    }
+}
 
-
-    nav {
+nav {
     background-color: #4a7295;
     padding: 10px;
-    }
+}
 
-    nav ul {
+nav ul {
     list-style-type: none;
     text-align: center;
-    }
+}
 
-    nav li {
+nav li {
     display: inline-block;
     margin: 0 15px;
-    }
+}
 
-    nav a {
+nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    }
+}
 
-    main {
+main {
     padding: 20px;
-    }
+}
 
-
-    .about {
+.about {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
@@ -50,27 +48,98 @@
     border-radius: 10px;
     margin-bottom: 20px;
     gap: 30px;
-    }
+}
 
-    .about img {
+.about img {
     width: 200px;
     margin-bottom: 10px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-    }
+}
 
-
-    .section-two {
+.section-two {
     background-color: #618fba;
     color: white;
     padding: 20px;
     border-radius: 10px;
-    }
+}
 
-
-    footer {
+footer {
     background-color: #4a7295;
     color: white;
     text-align: center;
     padding: 10px;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+/* Tablet (≤900px) */
+@media (max-width: 900px) {
+    .about {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
     }
+
+    .about img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .section-two {
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 600px) {
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .about, .section-two {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .about img, .section-two img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    header, nav, main, footer {
+        border-radius: 0;
+    }
+}
+
+
+@media (max-width: 400px) {
+    header h1 {
+        font-size: 1.2rem;
+    }
+
+    nav a {
+        font-size: 0.95rem;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .about, .section-two {
+        padding: 10px;
+    }
+}
